@@ -1,0 +1,18 @@
+1.What is an Array?
+ ->An Array is a collection of elements arranged in order.
+ ->Each element has a position number called an index, starting from 0.
+
+2. How storing happens in an array
+ ->When you create an array, the computer reserves a block of memory large enough to hold all   elements.
+ ->Each element is stored at a specific index.
+ ->You can add elements:
+ ->At the end → array automatically uses the next index.
+
+ 2. Problem when array grows
+  ->If your array is full and you try to add another element, it wants to expand contiguously.
+  ->But if the next memory block is already reserved, it cannot just expand in place.
+  ->Allocate a new bigger block of memory somewhere else (usually bigger than the current array to avoid frequent reallocations).
+  ->Copy existing elements from the old array to the new block.
+  ->Free the old memory.
+  ->This is why appending to an array is usually fast, but occasionally there is a slower operation when resizing happens.
+  ->To reduce frequent copies, dynamic arrays usually allocate extra space in advance (like 2× current size).
