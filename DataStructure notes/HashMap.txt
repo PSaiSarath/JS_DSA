@@ -2,4 +2,5 @@ What is HashMap ?
 1.A HashMap is a data structure that stores data in key → value pairs.
 2.You provide a key and a value.
 3.The HashMap uses a HASHFUNCTION to figure out where in memory to store the value.
-4.When you want the value back, you provide the key again. The hash function immediately tells the computer where to look, so it doesn’t need to scan all elements unlike array.
+4.When you want the value back, you provide the key again. 
+The hash function immediately tells the computer where to look, so it doesn’t need to scan all elements unlike array.
